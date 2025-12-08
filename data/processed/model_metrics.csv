@@ -1,0 +1,2 @@
+best_model,test_accuracy,test_f1,training_samples,sample_fraction
+HistGradientBoosting,0.7031495760923774,0.673300748237189,60727,0.5
